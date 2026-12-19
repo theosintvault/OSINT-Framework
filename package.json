@@ -11,14 +11,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/lockfale/OSINT-Framework.git"
+    "url": "git+https://github.com/theosintvault/OSINT-Framework.git"
   },
   "author": "Justin Nordine (s0lray)",
-  "license": "",
+  "license": "MIT",
   "bugs": {
-    "url": "https://github.com/lockfale/OSINT-Framework/issues"
+    "url": "https://github.com/theosintvault/OSINT-Framework/issues"
   },
-  "homepage": "https://github.com/lockfale/OSINT-Framework#readme",
+  "homepage": "https://github.com/theosintvault/OSINT-Framework#readme",
   "devDependencies": {
     "copyfiles": "^1.0.0",
     "d3": "^7.9.0",

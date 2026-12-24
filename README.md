@@ -1,5 +1,7 @@
 # OSINT Framework
 
+This is my working fork of [OSINT Framework](https://github.com/lockfale/OSINT-Framework), kept as a reference for organizing free and publicly accessible OSINT resources. I use it to test and maintain structured resource metadata while keeping the original project and its upstream ownership clear.
+
 http://osintframework.com
 
 ## Notes
@@ -45,7 +47,7 @@ Follow me on Twitter: @jnordine - https://twitter.com/jnordine
 Watch or star the project on Github: https://github.com/lockfale/osint-framework
 
 ### Suggestions, Comments, Feedback
-Feedback or new tool suggestions are extremely welcome!  Please feel free to submit a pull request or open an issue on github or reach out on Twitter.
+Feedback or new tool suggestions are extremely welcome! Please feel free to submit a pull request or open an issue on github or reach out on Twitter.
 
 ### Contribute with a GitHub Pull Request
 For new resources, please ensure that the site is available for public and free use.
@@ -61,10 +63,10 @@ For new resources, please ensure that the site is available for public and free 
   "status": "live",
   "pricing": "free",
   "bestFor": "Primary use case in one sentence",
-  "input": "What the tool accepts (e.g., Username, Domain, IP address)",
-  "output": "What the tool returns (e.g., Profile matches, DNS records)",
+  "input": "What the tool accepts",
+  "output": "What the tool returns",
   "opsec": "passive",
-  "opsecNote": "Any operational security considerations for using this tool.",
+  "opsecNote": "Any operational security considerations",
   "localInstall": true,
   "googleDork": false,
   "registration": false,

@@ -7,7 +7,7 @@ http://osintframework.com
 ## Notes
 OSINT framework focused on gathering information from free tools or resources. The intention is to help people find free OSINT resources. Some of the sites included might require registration or offer more data for $$$, but you should be able to get at least a portion of the available information for no cost.
 
-I originally created this framework with an information security point of view. Since then, the response from other fields and disciplines has been incredible. I would love to be able to include any other OSINT resources, especially from fields outside of infosec. Please let me know about anything that might be missing!
+The upstream project was created from an information-security perspective and has grown to include resources from many other fields. This fork keeps a working copy of the resource catalog and its structured metadata for local review and maintenance.
 
 Please visit the framework at the link below and good hunting!
 
@@ -43,8 +43,7 @@ Each tool entry in `arf.json` can include structured metadata beyond the name an
 | `deprecated` | boolean | Whether the tool is deprecated |
 
 ### For Update Notifications
-Follow me on Twitter: @jnordine - https://twitter.com/jnordine  
-Watch or star the project on Github: https://github.com/lockfale/osint-framework
+For upstream project updates and ownership, see [lockfale/OSINT-Framework](https://github.com/lockfale/OSINT-Framework).
 
 ### Suggestions, Comments, Feedback
 Feedback or new tool suggestions are extremely welcome! Please feel free to submit a pull request or open an issue on github or reach out on Twitter.

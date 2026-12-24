@@ -1,89 +1,49 @@
 # OSINT Framework
 
-This is my working fork of [OSINT Framework](https://github.com/lockfale/OSINT-Framework), kept as a reference for organizing free and publicly accessible OSINT resources. I use it to test and maintain structured resource metadata while keeping the original project and its upstream ownership clear.
+> Note: This fork tracks the upstream OSINT Framework resource catalog and its metadata. The live framework runs at https://osintframework.com and its frontend source is maintained by the upstream project.
 
-http://osintframework.com
+This is a working fork of [lockfale/OSINT-Framework](https://github.com/lockfale/OSINT-Framework). It keeps a copy of the resource tree for local review and maintenance. The upstream project owns the original framework and its public site.
 
-## Notes
-OSINT framework focused on gathering information from free tools or resources. The intention is to help people find free OSINT resources. Some of the sites included might require registration or offer more data for $$$, but you should be able to get at least a portion of the available information for no cost.
+## Upstream
 
-The upstream project was created from an information-security perspective and has grown to include resources from many other fields. This fork keeps a working copy of the resource catalog and its structured metadata for local review and maintenance.
+- Project: https://github.com/lockfale/OSINT-Framework
+- Live site: https://osintframework.com
 
-Please visit the framework at the link below and good hunting!
+## Fork scope
 
-https://osintframework.com
+This repository is a resource catalog, not a separate OSINT Vault web application. Review the upstream project before proposing changes that affect the shared resource tree.
 
-### Legend
+## Resource markers
 
-#### Name Markers
-(T) - Indicates a link to a tool that must be installed and run locally
-(D) - Google Dork, for more information: <a href="https://en.wikipedia.org/wiki/Google_hacking">Google Hacking</a>
-(R) - Requires registration
-(M) - Indicates a URL that contains the search term and the URL itself must be edited manually
+- `(T)`: install and run the tool locally.
+- `(D)`: Google search operator query.
+- `(R)`: account registration is required.
+- `(M)`: edit the URL to add the search term.
 
-#### Tool Metadata Fields
-Each tool entry in `arf.json` can include structured metadata beyond the name and URL:
+## Resource metadata
 
-| Field | Type | Description |
-|-------|------|-------------|
-| `description` | string | What the tool does |
-| `status` | string | `live`, `degraded`, `down`, or `deprecated` |
-| `pricing` | string | `free`, `freemium`, or `paid` |
-| `bestFor` | string | Primary use case in one line |
-| `input` | string | What the tool takes as input |
-| `output` | string | What the tool returns |
-| `opsec` | string | `passive` or `active` |
-| `opsecNote` | string | Operational security considerations |
-| `localInstall` | boolean | Corresponds to `(T)` marker |
-| `googleDork` | boolean | Corresponds to `(D)` marker |
-| `registration` | boolean | Corresponds to `(R)` marker |
-| `editUrl` | boolean | Corresponds to `(M)` marker |
-| `api` | boolean | Whether the tool offers an API |
-| `invitationOnly` | boolean | Whether access requires an invitation |
-| `deprecated` | boolean | Whether the tool is deprecated |
+Each tool entry in `arf.json` can include:
 
-### For Update Notifications
-For upstream project updates and ownership, see [lockfale/OSINT-Framework](https://github.com/lockfale/OSINT-Framework).
+| Field | Meaning |
+|---|---|
+| `description` | What the resource does |
+| `status` | `live`, `degraded`, `down`, or `deprecated` |
+| `pricing` | `free`, `freemium`, or `paid` |
+| `bestFor` | Main use case |
+| `input` | Accepted input |
+| `output` | Returned result |
+| `opsec` | `passive` or `active` |
+| `opsecNote` | Operational security note |
+| `localInstall` | Whether local installation is required |
+| `googleDork` | Whether the entry is a Google dork |
+| `registration` | Whether registration is required |
+| `editUrl` | Whether the URL needs manual editing |
+| `api` | Whether an API is available |
+| `invitationOnly` | Whether access requires an invitation |
+| `deprecated` | Whether the resource is deprecated |
 
-### Suggestions, Comments, Feedback
-Feedback or new tool suggestions are extremely welcome! Please feel free to submit a pull request or open an issue on github or reach out on Twitter.
+## Contributing
 
-### Contribute with a GitHub Pull Request
-For new resources, please ensure that the site is available for public and free use.
+Check that a proposed resource is publicly accessible and belongs in the relevant category. Confirm the URL and describe access requirements. Submit changes through a pull request.
 
-1. Update `arf.json` with your new tool entry in the appropriate category folder. Use the enriched format below:
-
-```json
-{
-  "name": "Example Name (T)",
-  "type": "url",
-  "url": "https://example.com",
-  "description": "Brief description of what the tool does and its key capabilities.",
-  "status": "live",
-  "pricing": "free",
-  "bestFor": "Primary use case in one sentence",
-  "input": "What the tool accepts",
-  "output": "What the tool returns",
-  "opsec": "passive",
-  "opsecNote": "Any operational security considerations",
-  "localInstall": true,
-  "googleDork": false,
-  "registration": false,
-  "editUrl": false,
-  "api": false,
-  "invitationOnly": false,
-  "deprecated": false
-}
-```
-
-At a minimum, include `name`, `type`, and `url`. The metadata fields are strongly encouraged as they help users understand each tool at a glance.
-
-Append `(T)`, `(D)`, `(R)`, or `(M)` to the name when applicable, and set the corresponding boolean field to `true`.
-
-2. Submit your pull request!
-
-## OSINT Framework Website
-
-https://osintframework.com
-
-Happy Hunting!
+For upstream updates and ownership, use the upstream repository rather than this fork.
